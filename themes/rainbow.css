@@ -1,0 +1,19 @@
+body {
+    background: linear-gradient(to right, #ff6a00, #ee0979);
+    color: white;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+button {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    background-color: white;
+    color: #ee0979;
+    border: none;
+    border-radius: 5px;
+}
+table {
+    margin: auto;
+    background-color: white;
+    color: black;
+}
